@@ -1,8 +1,10 @@
-# tampermonkey_skript_set
+# Tampermonkey_Skript_Set
 
-Набор моих userscript-ов для Tampermonkey. Каждый скрипт лежит в своей папке со своим README.
+Набор моих userscript-ов для Tampermonkey: удобства на Boosty, починка горячих клавиш видео на русской раскладке и кнопки скорости поверх YouTube. Каждый скрипт лежит в своей папке со своим README.
 
-## Скрипты
+**Тип · Стек · Статус:** userscript-ы · JavaScript (Tampermonkey/Violentmonkey) · рабочие скрипты.
+
+## Что умеет
 
 | Скрипт | Что делает | Установить |
 |---|---|---|
@@ -10,10 +12,25 @@
 | [Fixed_Video_Folding](Fixed_Video_Folding/) | Горячие клавиши видео (мини-плеер, полный экран и др.) работают на русской раскладке | [установить](https://raw.githubusercontent.com/ddyakovlev1/tampermonkey_skript_set/main/Fixed_Video_Folding/fixed-video-folding.user.js) |
 | [YouTube_Speed_Unblocker](YouTube_Speed_Unblocker/) | Кнопки любой скорости поверх плеера YouTube, видео и Shorts | [установить](https://raw.githubusercontent.com/ddyakovlev1/tampermonkey_skript_set/main/YouTube_Speed_Unblocker/youtube-speed.user.js) |
 
-## Как установить
+## Что внутри
 
-1. Поставь расширение [Tampermonkey](https://www.tampermonkey.net/).
-2. Нажми ссылку «установить» в таблице.
-3. Tampermonkey покажет окно установки. Нажми **«Установить»**.
+| Путь | Что это |
+|---|---|
+| `Boosty_Plus/` | `boosty-plus.user.js`, README скрипта и тесты (`tests/boosty-plus.test.js`). |
+| `Fixed_Video_Folding/` | `fixed-video-folding.user.js` и README. |
+| `YouTube_Speed_Unblocker/` | `youtube-speed.user.js` и README. |
+| `CLAUDE.md` | Правила для ИИ-агентов при работе с репозиторием. |
+| `docs/superpowers/` | Спека и план по Boosty_Plus. |
 
-Обновления Tampermonkey подтягивает сам из этого репозитория.
+## Установка
+
+1. Поставить [Tampermonkey](https://www.tampermonkey.net/) (или Violentmonkey).
+2. Открыть ссылку на `.user.js` из таблицы выше.
+3. Расширение предложит установить скрипт — подтвердить.
+4. Обновить вкладку сайта.
+
+Скрипты работают на своих сайтах: Boosty_Plus — на Boosty, Fixed_Video_Folding — на всех сайтах, YouTube_Speed_Unblocker — на YouTube.
+
+## Разработка
+
+Тесты Boosty_Plus — в `Boosty_Plus/tests/` (Node.js). Остальные скрипты проверяются вручную на живых страницах.
